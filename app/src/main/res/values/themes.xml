@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Papt" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/salad_primary</item>
+        <item name="colorPrimaryDark">@color/salad_primary_dark</item>
+        <item name="colorAccent">@color/salad_accent</item>
+        <item name="android:statusBarColor">@color/salad_primary_dark</item>
+        <item name="android:navigationBarColor">@color/salad_background</item>
+        <item name="android:windowBackground">@color/salad_background</item>
+        <item name="android:colorBackground">@color/salad_background</item>
+    </style>
+    <style name="Theme.Papt" parent="Base.Theme.Papt" />
+</resources>

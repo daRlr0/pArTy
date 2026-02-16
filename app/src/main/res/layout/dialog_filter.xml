@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/filter"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/salad_text_primary" />
+
+    <RadioGroup
+        android:id="@+id/radioFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp">
+
+        <RadioButton
+            android:id="@+id/filterAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/filter_all"
+            android:textColor="@color/salad_text_primary" />
+
+        <RadioButton
+            android:id="@+id/filterFuture"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/filter_future"
+            android:textColor="@color/salad_text_primary" />
+
+        <RadioButton
+            android:id="@+id/filterPast"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/filter_past"
+            android:textColor="@color/salad_text_primary" />
+
+        <RadioButton
+            android:id="@+id/filterByOrganizer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/filter_by_organizer"
+            android:textColor="@color/salad_text_primary" />
+
+        <RadioButton
+            android:id="@+id/filterByGuest"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/filter_by_guest"
+            android:textColor="@color/salad_text_primary" />
+    </RadioGroup>
+
+    <Spinner
+        android:id="@+id/spinnerFilterOrganizer"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"
+        android:background="@color/salad_surface" />
+
+    <Spinner
+        android:id="@+id/spinnerFilterGuest"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"
+        android:background="@color/salad_surface" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnFilterApply"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/save"
+        app:backgroundTint="@color/salad_primary" />
+</LinearLayout>
